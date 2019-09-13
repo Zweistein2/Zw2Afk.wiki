@@ -2,6 +2,6 @@
 
 ### Grundlagen
 
-* Installation
-* Befehle
-* Berechtigungen
+* [Installation](Installation)
+* [Befehle](Befehle)
+* [Berechtigungen](Berechtigungen)
